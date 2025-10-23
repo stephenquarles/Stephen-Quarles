@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Glitch & Grit — echo</title>
+  <style>
+  body { background:#0a0a0a; color:#e6e6e6; font-family: system-ui, -apple-system, Arial, sans-serif; margin:0; }
+  main { padding: 1.2rem; max-width: 900px; margin: auto; }
+  a { color:#9affd1; text-decoration: none; border-bottom: 1px dotted #9affd1; }
+  a:hover { color:#ff86d1; border-bottom-color:#ff86d1; }
+  img { max-width: 100%; height: auto; image-rendering: pixelated; }
+  .accent { color:#ff86d1; }
+  .muted { color:#9aa0a6; }
+  .underline { text-decoration: underline; }
+  nav { display:flex; gap:1rem; flex-wrap:wrap; padding:0.75rem 1.2rem; background: #111; position: sticky; top:0; z-index: 2; border-bottom:1px solid #333; }
+  nav a { padding:0.3rem 0.5rem; background:#161616; border:1px dashed #333; }
+  nav a:hover { transform: rotate(-1deg) translateY(-2px); background:#1e1e1e; filter:hue-rotate(40deg) saturate(1.4); }
+  .frame { border:2px dashed #444; padding:1rem; margin:1rem 0; background: #0f0f0f; box-shadow: 0 0 0 4px #0f0f0f, 0 0 20px rgba(255,134,209,0.12) inset; }
+  .grid { display:grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  @media (max-width: 700px){ .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+  <nav>
+    <a href="intro.html">intro</a>
+    <a href="texture.html">texture</a>
+    <a href="echo.html">echo</a>
+  </nav>
+  <main>
+    <h1>Echoes</h1>
+    <h3 class="accent">what repeats, returns, and refuses to resolve</h3>
+    <div class="frame">
+      <p><em>Each fragment misses the whole, yet together they hum. The broken edges—not the smooth gradients—carry the weight of recognition.</em></p>
+      <p class="underline">I’m learning to read the gaps. The story doesn’t vanish when it tears; it multiplies.</p>
+    </div>
+    <div class="grid">
+      <div>
+        <img src='images/poor_image.png' alt='poor quality image'/>
+      </div>
+      <div>
+        
+      </div>
+    </div>
+    <p class="muted">palette: #0a0a0a (bg), #e6e6e6 (text), #9affd1 (links), #ff86d1 (accent)</p>
+  </main>
+</body>
+</html>
