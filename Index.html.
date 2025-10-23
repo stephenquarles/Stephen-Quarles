@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Stephen Quarles — Glitch & Grit</title>
+</head>
+<body>
+  <h1>Glitch &amp; Grit — Index</h1>
+  <p>Links to my HTML pieces for this project.</p>
+  <ul>
+    <li><a href="intro.html">intro.html</a></li>
+    <li><a href="texture.html">texture.html</a></li>
+    <li><a href="echo.html">echo.html</a></li>
+  </ul>
+</body>
+</html>
